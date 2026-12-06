@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Docker Compose</title>
+</head>
+<body>
+  <p>Frontend працює</p>
+  <p id="result">Завантаження...</p>
+  <script>
+    fetch("/api/visits")
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        document.getElementById("result").textContent =
+          "Відвідувань (PostgreSQL): " + d.db + ", лічильник Redis: " + d.redis;
+      })
+      .catch(function () {
+        document.getElementById("result").textContent = "Помилка запиту до backend";
+      });
+  </script>
+</body>
+</html>
