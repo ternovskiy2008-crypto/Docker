@@ -96,7 +96,7 @@ docker-compose.yml
 
 <img width="1134" height="212" alt="image" src="https://github.com/user-attachments/assets/a8445dee-8d2b-4c15-bf86-48ce6e540fc3" />
 
-Завдання 5: 
+Завдання 5
 
 Створив спрощену діаграму C4:
 
@@ -145,4 +145,10 @@ docker-compose.yml:
 Перевірив роботу через localhost:
 
 <img width="578" height="367" alt="image" src="https://github.com/user-attachments/assets/962c2d68-c2e5-4643-8982-9c427895f5d5" />
+
+Завдання 6
+
+Побудував C4-Container Diagram
+
+<img width="1320" height="788" alt="image" src="https://github.com/user-attachments/assets/4027c7c1-2ee7-473c-81ce-5bc2a4cfd99b" />
 
