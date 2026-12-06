@@ -96,4 +96,10 @@ docker-compose.yml
 
 <img width="1134" height="212" alt="image" src="https://github.com/user-attachments/assets/a8445dee-8d2b-4c15-bf86-48ce6e540fc3" />
 
+Завдання 5: 
+
+Спрощена діаграма C4:
+
+<img width="1421" height="770" alt="image" src="https://github.com/user-attachments/assets/1c404c8d-48e3-401e-8fa7-ffb3bb9024b1" />
+
 
