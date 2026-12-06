@@ -1,4 +1,4 @@
-<img width="664" height="169" alt="image" src="https://github.com/user-attachments/assets/b018f29b-544f-4366-831b-582df2c19779" />Завдання 1
+Завдання 1
 
 1 Встановлено Docker Desktop
 
@@ -58,5 +58,42 @@
 
 <img width="644" height="49" alt="image" src="https://github.com/user-attachments/assets/df297a99-736a-488f-ac31-606446a327d5" />
 
+Завдання 4
+
+1 Створив папку compose-app
+
+<img width="622" height="255" alt="image" src="https://github.com/user-attachments/assets/c6ddf1bf-ab5b-4ab1-a62b-fd09c1009f1c" />
+
+2 Створив два сервіси
+
+backend (Python Flask):
+
+app.py 
+
+<img width="564" height="782" alt="image" src="https://github.com/user-attachments/assets/d4f5d76f-0c80-4199-a186-6a10c9754cad" />
+
+requirements.txt
+
+<img width="550" height="78" alt="image" src="https://github.com/user-attachments/assets/1737a467-0c98-4881-9abe-dcee29cc3c9a" />
+
+Dockerfile
+
+<img width="527" height="155" alt="image" src="https://github.com/user-attachments/assets/8657f936-3923-4a82-a330-636dde399e07" />
+
+db (PostgreSQL):
+
+docker-compose.yml
+
+<img width="556" height="496" alt="image" src="https://github.com/user-attachments/assets/c2d66265-68cb-49a4-99e5-0e96488c270d" />
+
+3 Запустив: docker compose up
+
+<img width="987" height="970" alt="image" src="https://github.com/user-attachments/assets/143ce789-7a48-4161-9e8e-42e41a098b16" />
+
+<img width="994" height="963" alt="image" src="https://github.com/user-attachments/assets/7880bcee-dc85-4f73-8806-7b5675caf0f8" />
+
+<img width="996" height="572" alt="image" src="https://github.com/user-attachments/assets/45b67a7a-d349-4aaf-8208-fe263ddbc10c" />
+
+<img width="1134" height="212" alt="image" src="https://github.com/user-attachments/assets/a8445dee-8d2b-4c15-bf86-48ce6e540fc3" />
 
 
