@@ -1,4 +1,4 @@
-Завдання 1
+<img width="664" height="169" alt="image" src="https://github.com/user-attachments/assets/b018f29b-544f-4366-831b-582df2c19779" />Завдання 1
 
 1 Встановлено Docker Desktop
 
@@ -44,7 +44,19 @@
 
 <img width="906" height="505" alt="image" src="https://github.com/user-attachments/assets/6ae316ba-7287-4675-9765-bd81c1c14c18" />
 
+Завдання 3
 
+1 Створив простий файл app.py
+
+2 Написав Dockerfile
+
+3 Побудував образ: docker build -t my-python-app .
+
+<img width="985" height="577" alt="image" src="https://github.com/user-attachments/assets/21c2a84d-d4d9-41da-bc39-e997f7973370" />
+
+4 Запустив контейнер: docker run my-python-app
+
+<img width="644" height="49" alt="image" src="https://github.com/user-attachments/assets/df297a99-736a-488f-ac31-606446a327d5" />
 
 
 
