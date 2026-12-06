@@ -98,8 +98,51 @@ docker-compose.yml
 
 Завдання 5: 
 
-Спрощена діаграма C4:
+Створив спрощену діаграму C4:
 
 <img width="1421" height="770" alt="image" src="https://github.com/user-attachments/assets/1c404c8d-48e3-401e-8fa7-ffb3bb9024b1" />
 
+Реалізував цю архітектуру у вигляді docker-compose.yml
+
+backend:
+
+app.py
+
+<img width="1092" height="942" alt="image" src="https://github.com/user-attachments/assets/0c6e3e30-4b2f-4b2b-a481-bc71193dd1e0" />
+
+<img width="541" height="193" alt="image" src="https://github.com/user-attachments/assets/fb2dafde-48d1-473d-bb48-d62f69836011" />
+
+requirements.txt
+
+<img width="612" height="101" alt="image" src="https://github.com/user-attachments/assets/ab965bd2-0b31-41d3-bef1-93c59e2e8936" />
+
+Dockerfile
+
+<img width="584" height="161" alt="image" src="https://github.com/user-attachments/assets/482e40cf-b6ce-4251-9618-4dddec6ab560" />
+
+frontend:
+
+index.html
+
+<img width="794" height="462" alt="image" src="https://github.com/user-attachments/assets/3837ed62-f45a-468a-aea6-e765f7395ac5" />
+
+default.conf
+
+<img width="620" height="267" alt="image" src="https://github.com/user-attachments/assets/8ff7f82a-f08c-4421-a0de-4555dae3cff8" />
+
+docker-compose.yml:
+
+<img width="694" height="744" alt="image" src="https://github.com/user-attachments/assets/5a41fd89-fd49-40e0-854a-cef3874a42d9" />
+
+Запустив: docker compose up --build
+
+<img width="1103" height="987" alt="image" src="https://github.com/user-attachments/assets/2b5b94ad-355e-419f-b476-ecc583e94efa" />
+
+<img width="1098" height="972" alt="image" src="https://github.com/user-attachments/assets/8579be9c-e5b3-4afb-aec8-015b3b520492" />
+
+<img width="1104" height="979" alt="image" src="https://github.com/user-attachments/assets/78499851-0746-45ac-9a96-2e2d44ab34c1" />
+
+Перевірив роботу через localhost:
+
+<img width="578" height="367" alt="image" src="https://github.com/user-attachments/assets/962c2d68-c2e5-4643-8982-9c427895f5d5" />
 
